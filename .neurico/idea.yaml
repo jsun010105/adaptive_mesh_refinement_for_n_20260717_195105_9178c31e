@@ -1,0 +1,52 @@
+idea:
+  title: Adaptive Mesh Refinement for Numerical Solution of Partial Differential Equations
+    with Singularities
+  domain: mathematics
+  hypothesis: 'An adaptive mesh refinement algorithm using gradient-based error estimation
+    can achieve exponential convergence rates for PDEs with localized singularities,
+    outperforming uniform mesh approaches by at least one order of magnitude in accuracy
+    per degree of freedom. The method will automatically detect and refine regions
+    near singularities without prior knowledge of their locations.
+
+    '
+  background:
+    description: 'Many physical phenomena modeled by PDEs exhibit singular behavior
+      at specific spatial locations (e.g., crack tips, shock waves, boundary layers).
+      Traditional uniform mesh methods require excessive computational resources to
+      resolve these features accurately. Adaptive mesh refinement (AMR) offers a promising
+      approach to concentrate computational effort where needed most, but optimal
+      refinement strategies remain an open question in numerical analysis.
+
+      '
+  methodology:
+    approach: Develop and test a hierarchical AMR algorithm with posterior error estimation
+      for 2D elliptic PDEs with known singular solutions
+    steps:
+    - Implement finite element solver with hierarchical basis functions on quadtree
+      mesh structure
+    - Design gradient-based error estimator to identify refinement regions and establish
+      refinement threshold criteria
+    - 'Test on benchmark problems: Laplace equation with corner singularities, Poisson
+      equation with point sources, and linear elasticity with crack-tip stress concentrations'
+    - Compare convergence rates against uniform refinement and existing AMR methods
+      using L2 and H1 error norms
+    - Analyze computational complexity and memory scaling as mesh is refined
+    metrics:
+    - Convergence rate (error vs. degrees of freedom on log-log plot)
+    - Computational efficiency (CPU time vs. accuracy achieved)
+    - Mesh quality metrics (aspect ratio distribution, element count near singularities)
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - numerical_analysis
+    - partial_differential_equations
+    - adaptive_methods
+    - finite_element_method
+    - computational_mathematics
+    idea_id: adaptive_mesh_refinement_for_n_20260717_195105_9178c31e
+    created_at: '2026-07-17T19:51:05.078691'
+    status: submitted
+    github_repo_name: adaptive_mesh_refinement_for_n_20260717_195105_9178c31e
+    github_repo_url: https://github.com/jsun010105/adaptive_mesh_refinement_for_n_20260717_195105_9178c31e
